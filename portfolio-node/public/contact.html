@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Portfolio</div>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/index.html#projects">Projects</a></li>
+        <li><a href="/index.html#hobbies">Hobbies</a></li>
+        <li><a href="/contact" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section contact">
+      <h1>Contact</h1>
+
+      <div class="upload-panel">
+        <h2>Upload Document</h2>
+        <div class="upload-controls">
+          <input type="file" id="document-upload" accept=".pdf,.txt" class="file-input-hidden">
+          <label for="document-upload" class="btn-file">Choose File</label>
+          <span id="file-name-display" class="file-name-display">No file chosen</span>
+          <button id="upload-btn" type="button">Upload</button>
+        </div>
+        <div id="upload-status" class="form-status" role="status" aria-live="polite"></div>
+
+        <div id="document-list-section">
+          <h3>Uploaded Documents</h3>
+          <ul id="documents-list"></ul>
+        </div>
+      </div>
+
+      <p class="body">Ask me anything! Type your prompt below and submit.</p>
+
+      <div class="chat-controls">
+        <label for="retrieval-method">Retrieval Method</label>
+        <select id="retrieval-method">
+          <option value="semantic">Semantic</option>
+          <option value="TFIDF">TF-IDF</option>
+        </select>
+      </div>
+
+      <form id="contact-form" class="chat-form" novalidate>
+        <label for="messages">Message</label>
+        <input id="messages" type="text" placeholder="Enter your prompt here." autocomplete="off" required />
+        <button id="submit" type="submit">Send</button>
+      </form>
+
+      <div id="response" class="chat-response" role="status" aria-live="polite"></div>
+
+      <div id="evidence-section" class="evidence-section" hidden>
+        <h3>Retrieved Evidence</h3>
+        <ul id="evidence-list"></ul>
+      </div>
+
+      <div id="confidence-section" class="confidence-section" hidden>
+        <h3>Confidence Metrics</h3>
+        <p>Overall: <span id="conf-overall"></span></p>
+        <p>Retrieval: <span id="conf-retrieval"></span></p>
+        <p>Response: <span id="conf-response"></span></p>
+        <p>Method: <span id="conf-method"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Shing Han</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

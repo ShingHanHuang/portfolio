@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Portfolio</div>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="panel">
+      <div class="panel-text">
+        <p class="eyebrow">About Me</p>
+        <h1>Hi, I’m Shing Han.</h1>
+        <p class="body">
+          I enjoy turning ideas into real products through code. With a background in Android and backend development, I’m now focused on AI and machine learning. I’m currently a Computer Science student at the University of San Francisco. I care about clean design, thoughtful systems, and building technology that feels both useful and human. Curious by nature, I’m always learning and exploring better ways to create meaningful digital experiences.
+        </p>
+      </div>
+      <div class="panel-visual">
+        <img src="images/peter.jpg" alt="Portrait illustration">
+      </div>
+    </section>
+
+    <section id="projects" class="section featured">
+      <h2>Projects</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Intern Project</h3>
+          <p>Developed a unified interface to run large language models on-device by integrating llama.cpp and Qualcomm QNN.
+            Enabled efficient LLM deployment across phones, PCs, and IoT devices, with significant performance improvements in multimodal.</p>
+          <a href="https://example.com" target="_blank" rel="noreferrer">See details →</a>
+        </article>
+        <article class="card">
+          <h3>Intern Project</h3>
+          <p>Built a chat-driven system that converts user intent into deployable AI pipelines and agents.
+            Leveraged LLM orchestration, retrieval-augmented generation (RAG), and context-aware workflows to generate production-ready HTTP endpoints.</p>
+          <a href="https://example.com" target="_blank" rel="noreferrer">See details →</a>
+        </article>
+        <article class="card">
+          <h3>Machine Learning Project</h3>
+          <p>Developed an NLP pipeline for sentiment classification using TF-IDF and BERT embeddings with a KNN classifier.
+            Improved model performance through feature engineering, exploratory data analysis, and systematic evaluation.</p>
+          <a href="https://example.com" target="_blank" rel="noreferrer">See details →</a>
+        </article>
+      </div>
+    </section>
+    <section id="hobbies" class="section featured">
+      <h2>Hobbies</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Basketball</h3>
+          <p>Weekend pick-up games to stay sharp and enjoy some fast breaks.</p>
+          <img src="images/basketball.jpg" alt="Playing basketball on an outdoor court">
+          <a href="https://example.com" target="_blank" rel="noreferrer">Game log →</a>
+        </article>
+        <article class="card">
+          <h3>Band Sessions</h3>
+          <p>Occasionally jamming with friends.</p>
+          <img src="images/band.jpg" alt="Guitarist performing under stage lights">
+          <a href="https://example.com" target="_blank" rel="noreferrer">Setlist →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills-quiz" class="section quiz">
+      <h2>Skills Quiz</h2>
+      <div class="quiz-fields">
+        <label for="username">Name</label>
+        <input id="username" type="text" placeholder="Enter your name" />
+
+        <label for="age">Age</label>
+        <input id="age" type="number" min="0" placeholder="Enter your age" />
+
+        <button id="start-quiz" type="submit">Start Quiz</button>
+      </div>
+
+      <div class="quiz-output">
+        <p id="greeting"></p>
+        <p id="age-check"></p>
+        <p id="skills-list"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Shing Han</p>
+  </footer>
+  <script src="script.js"></script> 
+</body>
+</html>
